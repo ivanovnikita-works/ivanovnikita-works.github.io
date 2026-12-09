@@ -3446,6 +3446,14 @@ html body > main.portfolio-page > nav.portfolio-project-nav .project-nav-short {
   }
 }
 </style>
+
+<style id="desktop-work-caption-layering">
+@media (min-width:721px){
+  .projects-page .work-button > .work-title,
+  .projects-page .work-button > .work-meta{z-index:0}
+  .projects-page .work-button > .work-image{z-index:1}
+}
+</style>
 </head>
 <body>
 <header class="site-header" role="banner" data-global-fixed-header="v109">
