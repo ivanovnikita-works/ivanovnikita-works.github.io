@@ -13,7 +13,7 @@
     projects:'IVANOV NIKITA',
     gallery:'Галерея',contacts:'Контакты',
     'project-olya-magazine':'ОЛЯ magazine','project-olya-clothes':'ОЛЯ — мерч',
-    'project-short-eye':'Short Eye','project-scale-clock':'Scale Clock',
+    'project-bigdata':'BIGDATA','project-short-eye':'Short Eye','project-scale-clock':'Scale Clock',
     'project-undder-magazine':'UNDDER magazine','project-scale-merch':'SCALE — мерч',
     'project-posters':'Постеры','project-nix':'NIX',
     'project-upnight':'Up Night','project-duvet':'Duvet'
@@ -21,7 +21,7 @@
   const EnglishRoutes={
     projects:'Projects',gallery:'Gallery',contacts:'Contact',
     'project-olya-magazine':'OLYA Magazine','project-olya-clothes':'OLYA — Apparel',
-    'project-short-eye':'Short Eye','project-scale-clock':'Scale Clock',
+    'project-bigdata':'BIGDATA','project-short-eye':'Short Eye','project-scale-clock':'Scale Clock',
     'project-undder-magazine':'UNDDER Magazine','project-scale-merch':'SCALE Merch',
     'project-posters':'Selected Posters','project-nix':'NIX',
     'project-upnight':'UPNIGHT','project-duvet':'DUVET'
